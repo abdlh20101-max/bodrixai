@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>بودريكس AI</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="top-bar">
+    <div class="logo">بودريكس AI</div>
+    <nav>
+      <button class="ghost">الباقات</button>
+      <button class="primary">ابدأ مجاناً</button>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>منصة ذكاء اصطناعي متكاملة — مجانية تماماً</h1>
+    <p>أدوات AI، بناء مواقع، ألعاب تفاعلية، نظام توكن ومكافآت.</p>
+    <div class="hero-actions">
+      <button class="primary" onclick="startChat()">ابدأ المحادثة مجاناً</button>
+      <button class="ghost">ابنِ موقعك الآن</button>
+    </div>
+    <div class="hero-badges">
+      <span>🎁 100% مجاني للبداية</span>
+      <span>🛠 +8 أداة AI</span>
+      <span>🪙 ∞ توكن قابلة للكسب</span>
+      <span>🤖 24/7 وكلاء تعمل تلقائياً (منطقياً)</span>
+    </div>
+  </section>
+
+  <section class="features">
+    <h2>ما تحصل عليه مجاناً</h2>
+    <p>لا نخفي الميزات خلف جدار الدفع.</p>
+    <div class="grid">
+      <div class="card">20 رسالة ذكاء اصطناعي يومياً</div>
+      <div class="card">بناء موقع HTML كامل</div>
+      <div class="card">8 أدوات AI متقدمة</div>
+      <div class="card">نظام نقاط ومكافآت</div>
+      <div class="card">خطة عمل + SWOT تلقائية</div>
+      <div class="card">ألعاب تفاعلية بالذكاء الاصطناعي</div>
+      <div class="card">نظام إحالة وكسب التوكن</div>
+      <div class="card">محتوى سوشيال ميديا</div>
+    </div>
+  </section>
+
+  <section class="chat-section" id="chat-box" style="display:none;">
+    <h2>شات بودريكس AI</h2>
+    <form onsubmit="sendMessage(event)">
+      <input type="text" id="msg" name="message" placeholder="اكتب رسالتك...">
+      <button type="submit" class="primary">إرسال</button>
+    </form>
+    <div id="reply" class="reply-box"></div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2026 بودريكس AI — جميع الحقوق محفوظة</p>
+    <p>bodrix.base44.app</p>
+  </footer>
+
+  <script>
+  function startChat() {
+    document.getElementById("chat-box").style.display = "block";
+    window.scrollTo({ top: document.body.scrollHeight, behavior: "smooth" });
+  }
+
+  async function sendMessage(e) {
+    e.preventDefault();
+    const msg = document.getElementById("msg").value;
+    if (!msg) return;
+
+    const res = await fetch("/chat", {
+      method: "POST",
+      body: new URLSearchParams({ message: msg }),
+      headers: { "Content-Type": "application/x-www-form-urlencoded" }
+    });
+
+    const data = await res.json();
+    document.getElementById("reply").innerText = data.reply;
+  }
+  </script>
+</body>
+</html>
