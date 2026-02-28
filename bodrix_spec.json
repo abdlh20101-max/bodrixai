@@ -157,7 +157,7 @@
     },
     "branding_rules": {
       "free_plan": {
-        "footer_html": "<!-- Built with Bodrix AI -->\n<footer style=\"text-align:center; font-size:12px; opacity:0.8; margin-top:40px;\">\n  مبني بواسطة <a href=\"https://bodrix.example\" target=\"_blank\">بودريكس AI</a>\n</footer>\n",
+        "footer_html": "<!-- Built with Bodrix AI -->\n<footer style=\"text-align:center; font-size:12px; opacity:0.8; margin-top:40px;\">\n  مبني بواسطة <a href=\"https://github.com/abdlh20101-max/bodrixai\" target=\"_blank\">بودريكس AI</a>\n</footer>\n",
         "removable": false
       },
       "paid_plans": {

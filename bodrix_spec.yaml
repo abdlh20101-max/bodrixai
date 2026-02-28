@@ -122,7 +122,7 @@ website_builder:
       footer_html: |
         <!-- Built with Bodrix AI -->
         <footer style="text-align:center; font-size:12px; opacity:0.8; margin-top:40px;">
-          مبني بواسطة <a href="https://bodrix.example" target="_blank">بودريكس AI</a>
+          مبني بواسطة <a href="https://github.com/abdlh20101-max/bodrixai" target="_blank">بودريكس AI</a>
         </footer>
       removable: false
     paid_plans:

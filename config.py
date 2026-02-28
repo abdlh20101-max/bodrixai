@@ -3,7 +3,7 @@ product:
   name: "بودريكس AI"
   brand_key: "Bodrix / بودريكس"
   tagline: "منصة ذكاء اصطناعي متكاملة — مجانية تماماً للبداية"
-  main_url_placeholder: "https://bodrix.example"
+  main_url_placeholder: "https://github.com/abdlh20101-max/bodrixai"
   style:
     theme: "داكن + خلفية شبكة 3D + نقاط متصلة"
     main_colors:
@@ -49,7 +49,7 @@ website_builder:
       footer_html: |
         <!-- Built with Bodrix AI -->
         <footer style="text-align:center; font-size:12px; opacity:0.8; margin-top:40px;">
-          مبني بواسطة <a href="https://bodrix.example" target="_blank">بودريكس AI</a>
+          مبني بواسطة <a href="https://github.com/abdlh20101-max/bodrixai" target="_blank">بودريكس AI</a>
         </footer>
       removable: false
     paid_plans:
